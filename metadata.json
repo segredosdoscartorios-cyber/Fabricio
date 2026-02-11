@@ -1,0 +1,7 @@
+{
+  "name": "Guia de Gratuidade Cartorial Brasil",
+  "description": "Uma plataforma completa para consulta de gratuidades em cartórios extrajudiciais, geração de requerimentos legais, declarações de hipossuficiência e verificação de selos cartorários, baseada no eBook 'Segredos dos Cartórios'.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
